@@ -6,4 +6,4 @@
 | cell 3   | cell 4   |
 
 
-[Link to Related Page](../home)
+[Link to Related Page](../wiki/home)
